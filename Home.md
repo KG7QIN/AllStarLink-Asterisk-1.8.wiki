@@ -4,10 +4,12 @@ Some here are some various notes that I will put here that might be of use to ot
 
 # Running Configure
 Before running ./configure, you will need to do the following:
+
     export PTLIB_CONFIG=/usr/share/ptlib/make/ptlib-config
 
 # Running make
 Before running make, you will need to do the following:
+
     export CC="gcc-4.9"
 
     export ASTCFLAGS="-Xlinker -zmuldefs"
