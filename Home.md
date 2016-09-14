@@ -2,7 +2,7 @@ Welcome to the AllStarLink-Asterisk-1.8 wiki!
 
 Some here are some various notes that I will put here that might be of use to others compiling this.
 
-# Running Configure
+# Running configure
 Before running ./configure, you will need to do the following:
 
     export PTLIB_CONFIG=/usr/share/ptlib/make/ptlib-config
